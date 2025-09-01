@@ -1,0 +1,59 @@
+
+body{
+
+  background-color:rgb(241, 206, 204) ;
+}
+
+.border{
+height: 100%;
+width: 100%;
+background:rgb(193, 191, 194);
+font-family: "Epunda Slab", serif;
+}
+
+.custom{
+margin-right: 10px;
+
+}
+
+.script{
+  font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+.btn-custom {
+  height: 70px;
+  width: 100px;
+  color: rgb(40, 40, 40);
+  background-color: transparent;
+  border: 2px solid rgb(40, 40, 40) ;
+  display: block;
+  margin: auto;            
+}
+/* margin 0px auto e la stessa cosa di bootstrap mx-auto senza il display block non funziona auto, essndo che il nostro  bottone e in line serve un display block se lo vogliamo mettere al centro */
+
+.btn-custom:hover{
+  background: rgb(193, 191, 194);
+  color: rgb(12, 2, 8);
+}
+
+p{
+  margin: 0px;
+  padding: 0px;
+  
+}
+
+.card-custom{
+  box-shadow : 2px 2px 5px rgb(40, 40, 40), -2px -2px 5px rgb(40, 40, 40);
+  height: 50px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.icon{
+  cursor: pointer;
+ color:  rgb(40, 40, 40);
+ 
+}
